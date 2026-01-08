@@ -1,0 +1,19 @@
+# Build directories
+build/
+__pycache__/
+*.pyc
+
+# PyInstaller spec file
+*.spec
+
+# Test PDFs (don't upload your actual portfolio)
+*.pdf
+!dist/*.pdf
+
+# Virtual environment
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
